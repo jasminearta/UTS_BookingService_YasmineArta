@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Service</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Booking Service</h2>
+    <form>
+      <label for="jenis">Jenis Kendaraan</label>
+      <select id="jenis" name="jenis">
+        <option value="minibus">Minibus</option>
+        <option value="sedan">Sedan</option>
+        <option value="pickup">Pickup</option>
+        <option value="truck">Truck</option>
+        <option value="bus">Bus</option>
+        <option value="motor">Motor</option>
+        <option value="mobil-listrik">Mobil Listrik</option>
+      </select><br>
+
+      <label for="nama">Nama Pemesan</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda"><br>
+
+      <label>Kategori Peminjam</label>
+      <div class="radio-group">
+        <input type="radio" id="pribadi" name="kategori" value="Pribadi">
+        <label for="pribadi">Pribadi</label>
+        <input type="radio" id="perusahaan" name="kategori" value="Perusahaan/Organisasi">
+        <label for="perusahaan">Perusahaan/Organisasi</label>
+      </div>
+
+      <label for="deskripsi">Deskripsi Kebutuhan</label>
+      <textarea id="deskripsi" name="deskripsi" placeholder="Tuliskan keperluan service Anda..."></textarea><br>
+
+      <label for="tanggal">Jam, Tanggal Service</label>
+      <input type="datetime-local" id="tanggal" name="tanggal"><br>
+
+      <label for="montir">Request Montir</label>
+      <input type="text" id="montir" name="montir" placeholder="Nama montir (opsional)"><br>
+
+      <label for="telepon">Telpon/HP</label>
+      <input type="tel" id="telepon" name="telepon" placeholder="0812xxxxxxx"><br>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="nama@email.com"><br>
+
+      <div class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
